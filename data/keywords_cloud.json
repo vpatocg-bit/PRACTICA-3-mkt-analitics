@@ -1,0 +1,73 @@
+{
+  "clusters": {
+    "etapa_1_hipotesis": {
+      "title": "Nube Obligatoria: Planteamiento e Hipótesis (Etapa 1)",
+      "min_required": 4,
+      "keywords": [
+        { "term": "embudo", "synonyms": ["embudo", "funnel", "recorrido", "recorrido del consumidor"], "weight": 1.0 },
+        { "term": "conversión", "synonyms": ["conversión", "conversion", "tasa de conversión", "acción objetivo"], "weight": 1.0 },
+        { "term": "adquisición", "synonyms": ["adquisición", "adquisicion", "tráfico", "fuentes de tráfico", "canales"], "weight": 1.0 },
+        { "term": "atribución", "synonyms": ["atribución", "atribucion", "trazabilidad", "origen"], "weight": 1.0 },
+        { "term": "pérdida", "synonyms": ["pérdida", "perdida", "fuga", "abandono", "deserción", "caída"], "weight": 1.0 },
+        { "term": "plataformas", "synonyms": ["facebook", "instagram", "tiktok", "google ads", "canales"], "weight": 1.0 },
+        { "term": "whatsapp", "synonyms": ["whatsapp", "chat", "cierre comercial", "conversaciones"], "weight": 1.0 },
+        { "term": "rentabilidad", "synonyms": ["rentabilidad", "eficiencia", "costo", "retorno", "cpa", "roas"], "weight": 1.0 }
+      ]
+    },
+    "etapa_2_depuracion": {
+      "title": "Nube Obligatoria: Auditoría y Calidad de Datos (Etapa 2)",
+      "min_required": 4,
+      "keywords": [
+        { "term": "utm", "synonyms": ["utm", "parámetros utm", "etiquetas utm", "código utm"], "weight": 1.0 },
+        { "term": "nomenclatura", "synonyms": ["nomenclatura", "estandarización", "normalizar", "dispersa"], "weight": 1.0 },
+        { "term": "duplicados", "synonyms": ["duplicados", "duplicidad", "desduplicar", "doble clic"], "weight": 1.0 },
+        { "term": "ga4", "synonyms": ["ga4", "google analytics", "analítica web", "eventos"], "weight": 1.0 },
+        { "term": "sesiones", "synonyms": ["sesiones", "visitas", "sesión", "sesiones con interacción"], "weight": 1.0 },
+        { "term": "clics vs sesiones", "synonyms": ["clics vs sesiones", "latencia", "ad blocker", "discrepancia técnica"], "weight": 1.0 },
+        { "term": "código de contacto", "synonyms": ["código de contacto", "journey_id", "sin código", "no atribuido"], "weight": 1.0 },
+        { "term": "ventana temporal", "synonyms": ["ventana temporal", "período", "30 días", "noviembre", "fuera de período"], "weight": 1.0 }
+      ]
+    },
+    "etapa_4_metricas": {
+      "title": "Nube Obligatoria: Interpretación de Métricas (Etapa 4)",
+      "min_required": 4,
+      "keywords": [
+        { "term": "ctr", "synonyms": ["ctr", "tasa de clics", "click-through"], "weight": 1.0 },
+        { "term": "cpc", "synonyms": ["cpc", "costo por clic", "coste por clic"], "weight": 1.0 },
+        { "term": "cpa", "synonyms": ["cpa", "costo por adquisición", "costo por venta"], "weight": 1.0 },
+        { "term": "roas", "synonyms": ["roas", "retorno publicitario", "retorno de inversión"], "weight": 1.0 },
+        { "term": "tasa de cierre", "synonyms": ["tasa de cierre", "cierre de ventas", "efectividad"], "weight": 1.0 },
+        { "term": "comparación", "synonyms": ["en comparación con", "frente a", "a diferencia de", "mientras que", "superior a"], "weight": 1.0 },
+        { "term": "volumen vs rentabilidad", "synonyms": ["volumen", "rentabilidad", "eficiencia", "tráfico"], "weight": 1.0 },
+        { "term": "inversión", "synonyms": ["inversión", "inversion", "presupuesto", "gasto publicitario"], "weight": 1.0 }
+      ]
+    },
+    "etapa_5_diagnostico": {
+      "title": "Nube Obligatoria: Diagnóstico y Decisiones de Presupuesto (Etapa 5)",
+      "min_required": 4,
+      "keywords": [
+        { "term": "cuello de botella", "synonyms": ["cuello de botella", "punto crítico", "fuga principal", "mayor pérdida"], "weight": 1.0 },
+        { "term": "tiempo de respuesta", "synonyms": ["tiempo de respuesta", "demora", "minutos", "espera"], "weight": 1.0 },
+        { "term": "rebote móvil", "synonyms": ["rebote móvil", "rebote", "bounce rate", "dispositivo móvil", "smartphones"], "weight": 1.0 },
+        { "term": "landing page", "synonyms": ["landing page", "página de destino", "tiempo de carga", "velocidad"], "weight": 1.0 },
+        { "term": "llamada a la acción", "synonyms": ["llamada a la acción", "cta", "botón whatsapp", "botón flotante"], "weight": 1.0 },
+        { "term": "presupuesto", "synonyms": ["presupuesto", "300", "$300", "asignación", "distribución"], "weight": 1.0 },
+        { "term": "evidencia numérica", "synonyms": ["ventas", "%", "$", "minutos", "segundos"], "weight": 1.0 },
+        { "term": "etapa afectada", "synonyms": ["etapa", "adquisición", "activación", "cierre", "calificación"], "weight": 1.0 }
+      ]
+    },
+    "etapa_6_recomendacion": {
+      "title": "Nube Obligatoria: Simulación y Dictamen Ejecutivo (Etapa 6)",
+      "min_required": 4,
+      "keywords": [
+        { "term": "margen de contribución", "synonyms": ["margen de contribución", "margen unitario", "$15", "costo variable"], "weight": 1.0 },
+        { "term": "contribución incremental", "synonyms": ["contribución incremental", "margen incremental neto", "ganancia neta"], "weight": 1.0 },
+        { "term": "escenarios", "synonyms": ["escenario", "conservador", "esperado", "optimista"], "weight": 1.0 },
+        { "term": "supuestos", "synonyms": ["supuestos", "hipótesis", "estimación", "modelo matemático"], "weight": 1.0 },
+        { "term": "riesgos y limitaciones", "synonyms": ["riesgos", "limitaciones", "incertidumbre", "capacidad operativa"], "weight": 1.0 },
+        { "term": "recomendación gerencial", "synonyms": ["recomendación", "estrategia", "prioridad", "plan de acción"], "weight": 1.0 },
+        { "term": "roas proyectado", "synonyms": ["roas proyectado", "cpa proyectado", "retorno esperado"], "weight": 1.0 }
+      ]
+    }
+  }
+}

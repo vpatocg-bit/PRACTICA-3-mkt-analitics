@@ -1,0 +1,21 @@
+[
+  { "id": "EST-01", "first_name": "ALEXIS SEBASTIAN", "last_name": "ABARCA BENAVIDES", "group": "Grupo 1 (Amarillo)", "color": "amber" },
+  { "id": "EST-02", "first_name": "MELANY ALEJANDRA", "last_name": "CARGUA RODRIGUEZ", "group": "Grupo 2 (Azul)", "color": "blue" },
+  { "id": "EST-03", "first_name": "GERSON ISAI", "last_name": "CHARCO SUQUI", "group": "Grupo 1 (Amarillo)", "color": "amber" },
+  { "id": "EST-04", "first_name": "PAULO SAITH", "last_name": "CHARIGUAMAN PEÑALOZA", "group": "Grupo 3 (Verde)", "color": "emerald" },
+  { "id": "EST-05", "first_name": "SEBASTIAN GABRIEL", "last_name": "CORONEL MIÑO", "group": "Grupo 2 (Azul)", "color": "blue" },
+  { "id": "EST-06", "first_name": "CRISTIAN EFRAIN", "last_name": "CUNISPUMA CEPEDA", "group": "Grupo 3 (Verde)", "color": "emerald" },
+  { "id": "EST-07", "first_name": "MICHAEL ISAAC", "last_name": "ESCOBAR PEREZ", "group": "Grupo 3 (Verde)", "color": "emerald" },
+  { "id": "EST-08", "first_name": "ANDREA ESTEFANIA", "last_name": "FLORES CALDERON", "group": "Grupo 2 (Azul)", "color": "blue" },
+  { "id": "EST-09", "first_name": "JOSE ERVIN", "last_name": "GUALAN CONDO", "group": "Grupo 3 (Verde)", "color": "emerald" },
+  { "id": "EST-10", "first_name": "DAYCE MAYERLI", "last_name": "GUANO TANDAZO", "group": "Grupo 3 (Verde)", "color": "emerald" },
+  { "id": "EST-11", "first_name": "MARCO JESUS", "last_name": "GUARANDA PAGUAY", "group": "Grupo 4 (General)", "color": "slate" },
+  { "id": "EST-12", "first_name": "DENNIS ESTALYN", "last_name": "HUEBLA MAGIN", "group": "Grupo 4 (General)", "color": "slate" },
+  { "id": "EST-13", "first_name": "MAYDELIN MARISOL", "last_name": "MACANCHI GONZALEZ", "group": "Grupo 1 (Amarillo)", "color": "amber" },
+  { "id": "EST-14", "first_name": "KEVIN ARNALDO", "last_name": "QUINZO SOLIS", "group": "Grupo 4 (General)", "color": "slate" },
+  { "id": "EST-15", "first_name": "BRILLIT ESTEFANIA", "last_name": "QUISNIA QUITAQUIS", "group": "Grupo 2 (Azul)", "color": "blue" },
+  { "id": "EST-16", "first_name": "JOSE NICOLAS", "last_name": "RUALES QUINCHUELA", "group": "Grupo 4 (General)", "color": "slate" },
+  { "id": "EST-17", "first_name": "DANILO FERNANDO", "last_name": "VALDIVIESO HERMOSA", "group": "Grupo 4 (General)", "color": "slate" },
+  { "id": "EST-18", "first_name": "GISSEL STEFANY", "last_name": "VERA ALDAZ", "group": "Grupo 1 (Amarillo)", "color": "amber" },
+  { "id": "EST-19", "first_name": "BYRON JOEL", "last_name": "YUMBAY AGUALSACA", "group": "Grupo 2 (Azul)", "color": "blue" }
+]

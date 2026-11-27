@@ -1,0 +1,62 @@
+[
+  {
+    "id": "LP-A",
+    "name": "Catálogo General de Productos",
+    "url_path": "/catalogo",
+    "description": "Muestra la variedad completa de conservas, dulces de higo y mermeladas con precios individuales y fotos de producto.",
+    "load_time_seconds": 3.8,
+    "mobile_score": 62,
+    "desktop_score": 88,
+    "traffic_share": "40% de sesiones (1.800 sesiones)",
+    "whatsapp_clicks": 280,
+    "click_rate": "15.55%",
+    "bounce_rate_mobile": "71.4%",
+    "bounce_rate_desktop": "46.2%",
+    "avg_time_on_page": "42 segundos",
+    "ux_issues": [
+      "Demasiados productos en la cabecera confunden al usuario móvil.",
+      "Botón de WhatsApp debajo del pliegue (requiere 3 scrolls en móvil).",
+      "Carga lenta de imágenes sin optimizar en formato PNG pesado."
+    ]
+  },
+  {
+    "id": "LP-B",
+    "name": "Promoción Cajas de Regalo Andinas",
+    "url_path": "/cajas-regalo",
+    "description": "Página dedicada exclusivamente a cajas turísticas de $25 con empaque artesanal, ideal para regalos y turistas.",
+    "load_time_seconds": 2.1,
+    "mobile_score": 89,
+    "desktop_score": 94,
+    "traffic_share": "35.5% de sesiones (1.600 sesiones)",
+    "whatsapp_clicks": 420,
+    "click_rate": "26.25%",
+    "bounce_rate_mobile": "44.1%",
+    "bounce_rate_desktop": "35.0%",
+    "avg_time_on_page": "1 minuto 18 segundos",
+    "ux_issues": [
+      "Excelente jerarquía visual y CTA flotante en versión móvil.",
+      "Testimonios y sellos de calidad artesanal de Riobamba visibles.",
+      "Falta selector rápido de cantidades antes de dar clic a WhatsApp."
+    ]
+  },
+  {
+    "id": "LP-C",
+    "name": "Producto Tradicional Destacado (Higo con Queso)",
+    "url_path": "/dulce-higo",
+    "description": "Enfoque nostálgico e histórico de la receta riobambeña en paila de cobre, orientado al consumo personal y familiar.",
+    "load_time_seconds": 2.9,
+    "mobile_score": 74,
+    "desktop_score": 90,
+    "traffic_share": "24.5% de sesiones (1.100 sesiones)",
+    "whatsapp_clicks": 200,
+    "click_rate": "18.18%",
+    "bounce_rate_mobile": "58.7%",
+    "bounce_rate_desktop": "41.3%",
+    "avg_time_on_page": "55 segundos",
+    "ux_issues": [
+      "Historia muy emotiva pero el precio no aparece de forma explícita.",
+      "El botón hacia WhatsApp dice 'Conoce más' en lugar de 'Pide por WhatsApp'.",
+      "No especifica los costos de envío interprovincial."
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "conversion": {
+    "term": "Conversión",
+    "description": "Acción objetivo o resultado esperado completado por el usuario en el embudo (clic, contacto, reserva o venta).",
+    "synonyms": [
+      "accion objetivo",
+      "meta completada",
+      "resultado esperado",
+      "cierre",
+      "exito comercial"
+    ]
+  },
+  "abandonment": {
+    "term": "Abandono / Deserción",
+    "description": "Pérdida o salida de usuarios entre una etapa y la subsiguiente del recorrido digital.",
+    "synonyms": [
+      "perdida",
+      "desercion",
+      "fuga",
+      "drop-off",
+      "caida",
+      "salida"
+    ]
+  },
+  "ctr": {
+    "term": "CTR (Click-Through Rate)",
+    "description": "Porcentaje de personas que hicieron clic en el enlace tras visualizar un anuncio o publicación.",
+    "synonyms": [
+      "tasa de clics",
+      "ratio de clics",
+      "porcentaje de clics",
+      "click-through"
+    ]
+  },
+  "cpc": {
+    "term": "CPC (Cost per Click)",
+    "description": "Costo promedio pagado por cada clic obtenido en una campaña publicitaria.",
+    "synonyms": [
+      "costo por clic",
+      "coste por clic",
+      "precio por clic"
+    ]
+  },
+  "cpm": {
+    "term": "CPM (Cost per Mille)",
+    "description": "Costo por cada mil impresiones generadas por un anuncio.",
+    "synonyms": [
+      "costo por mil impresiones",
+      "coste por mil"
+    ]
+  },
+  "cpa": {
+    "term": "CPA (Cost per Acquisition)",
+    "description": "Inversión publicitaria requerida para concretar una venta o adquisición de cliente atribuida.",
+    "synonyms": [
+      "costo por adquisicion",
+      "coste por cliente",
+      "costo por venta",
+      "cac"
+    ]
+  },
+  "roas": {
+    "term": "ROAS (Return on Ad Spend)",
+    "description": "Retorno de la inversión publicitaria calculado como ingresos atribuidos sobre presupuesto invertido.",
+    "synonyms": [
+      "retorno de la inversion publicitaria",
+      "retorno publicitario",
+      "ingresos sobre gasto"
+    ]
+  },
+  "landing_page": {
+    "term": "Landing Page",
+    "description": "Página web de destino diseñada específicamente para recibir tráfico y canalizar la conversión.",
+    "synonyms": [
+      "pagina de destino",
+      "pagina de aterrizaje",
+      "pagina web"
+    ]
+  },
+  "attribution": {
+    "term": "Atribución Digital",
+    "description": "Asignación fundamentada del crédito comercial de una conversión a los canales y campañas precedentes.",
+    "synonyms": [
+      "atribucion",
+      "asignacion de origen",
+      "traqueo",
+      "trazabilidad",
+      "origen del lead"
+    ]
+  },
+  "bottleneck": {
+    "term": "Cuello de Botella",
+    "description": "Punto de fricción o restricción donde se concentra la mayor pérdida o retraso del flujo de usuarios.",
+    "synonyms": [
+      "punto critico",
+      "restriccion de flujo",
+      "fuga principal",
+      "friccion",
+      "barrera"
+    ]
+  },
+  "lead": {
+    "term": "Lead / Oportunidad Comercial",
+    "description": "Contacto individual que ha mostrado interés específico en comprar y cuenta con datos para seguimiento.",
+    "synonyms": [
+      "prospecto",
+      "oportunidad",
+      "contacto calificado",
+      "cliente potencial"
+    ]
+  },
+  "utm": {
+    "term": "Parámetros UTM",
+    "description": "Etiquetas de seguimiento anexadas a la URL para identificar fuente, medio y campaña en analítica.",
+    "synonyms": [
+      "codigos utm",
+      "etiquetas utm",
+      "parametros de campana",
+      "utm source",
+      "utm campaign"
+    ]
+  },
+  "cta": {
+    "term": "CTA (Call to Action)",
+    "description": "Botón o llamado a la acción diseñado para guiar al usuario hacia el siguiente paso del embudo.",
+    "synonyms": [
+      "llamada a la accion",
+      "boton de accion",
+      "boton whatsapp"
+    ]
+  }
+}

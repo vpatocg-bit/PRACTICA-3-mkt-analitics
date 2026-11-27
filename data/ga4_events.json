@@ -1,0 +1,56 @@
+{
+  "total_sessions": 4500,
+  "event_totals": {
+    "session_start": 4500,
+    "page_view": 6840,
+    "user_engagement": 3610,
+    "scroll": 2790,
+    "click_whatsapp": 900
+  },
+  "by_channel": {
+    "Facebook": {
+      "sessions": 1080,
+      "click_whatsapp": 216,
+      "bounce_rate": "52.4%",
+      "avg_duration_sec": 78
+    },
+    "Instagram": {
+      "sessions": 1350,
+      "click_whatsapp": 324,
+      "bounce_rate": "44.8%",
+      "avg_duration_sec": 95
+    },
+    "TikTok": {
+      "sessions": 1620,
+      "click_whatsapp": 243,
+      "bounce_rate": "68.2%",
+      "avg_duration_sec": 41
+    },
+    "Google Ads": {
+      "sessions": 450,
+      "click_whatsapp": 117,
+      "bounce_rate": "38.5%",
+      "avg_duration_sec": 112
+    }
+  },
+  "by_device": {
+    "Móvil": {
+      "sessions": 3060,
+      "click_whatsapp": 520,
+      "click_rate": "17.0%",
+      "bounce_rate": "58.4%"
+    },
+    "Computadora": {
+      "sessions": 1080,
+      "click_whatsapp": 310,
+      "click_rate": "28.7%",
+      "bounce_rate": "39.1%"
+    },
+    "Tableta": {
+      "sessions": 360,
+      "click_whatsapp": 70,
+      "click_rate": "19.4%",
+      "bounce_rate": "49.5%"
+    }
+  }
+}

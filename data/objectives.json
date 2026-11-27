@@ -1,0 +1,75 @@
+[
+  {
+    "id": "OBJ-01",
+    "title": "Aumentar visitas a la landing page",
+    "stage": "Adquisición",
+    "problem": "Rendimiento y costo de adquisición desde canales pagados y orgánicos.",
+    "hypothesis_prompt": "¿Por qué la pérdida entre impresiones y clics/sesiones varía drásticamente entre Google Ads y TikTok?",
+    "focus_metrics": [
+      "CTR",
+      "CPC",
+      "CPM",
+      "Tasa de llegada a landing"
+    ]
+  },
+  {
+    "id": "OBJ-02",
+    "title": "Incrementar clics hacia WhatsApp en las landing pages",
+    "stage": "Activación / Interacción",
+    "problem": "Efectividad de la página de destino y experiencia móvil.",
+    "hypothesis_prompt": "¿Qué landing page y dispositivo presentan la mayor fuga de visitantes antes de iniciar contacto?",
+    "focus_metrics": [
+      "Tasa de clic a WhatsApp",
+      "Tasa de rebote",
+      "Tiempo de interacción por dispositivo"
+    ]
+  },
+  {
+    "id": "OBJ-03",
+    "title": "Generar más conversaciones efectivas en WhatsApp",
+    "stage": "Contacto y Transición",
+    "problem": "Fuga entre el clic registrado en la web y la conversación real en WhatsApp Business.",
+    "hypothesis_prompt": "¿Por qué existen 900 clics en botón de WhatsApp pero solo 360 conversaciones registradas en el chat?",
+    "focus_metrics": [
+      "Tasa de conversación",
+      "Pérdida Clic-Conversación",
+      "Atribución de contacto"
+    ]
+  },
+  {
+    "id": "OBJ-04",
+    "title": "Aumentar la calificación de oportunidades comerciales",
+    "stage": "Calificación",
+    "problem": "Calidad del lead y pertinencia de la consulta según canal de origen.",
+    "hypothesis_prompt": "¿Qué canales atraen prospectos con verdadera intención de compra frente a curiosos que abandonan?",
+    "focus_metrics": [
+      "Tasa de calificación",
+      "Motivos de descarte",
+      "Volumen de prospectos calificados"
+    ]
+  },
+  {
+    "id": "OBJ-05",
+    "title": "Incrementar las ventas y tasa de cierre comercial",
+    "stage": "Cierre y Conversión Final",
+    "problem": "Efectividad del proceso de atención en WhatsApp y tiempos de respuesta.",
+    "hypothesis_prompt": "¿Cuál es el impacto del tiempo de respuesta del vendedor sobre la probabilidad de concretar la venta?",
+    "focus_metrics": [
+      "Tasa de cierre",
+      "Conversión final",
+      "Tiempo de primera respuesta"
+    ]
+  },
+  {
+    "id": "OBJ-06",
+    "title": "Reducir el costo por adquisición (CPA) y maximizar el ROAS",
+    "stage": "Eficiencia Financiera",
+    "problem": "Eficiencia de la inversión publicitaria y asignación óptima de presupuesto.",
+    "hypothesis_prompt": "¿Qué campaña genera el menor costo por cliente adquirido y mayor retorno sobre la inversión?",
+    "focus_metrics": [
+      "CPA",
+      "ROAS",
+      "Rentabilidad atribuida"
+    ]
+  }
+]

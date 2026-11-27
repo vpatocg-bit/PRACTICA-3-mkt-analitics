@@ -1,0 +1,184 @@
+{
+  "version": "2.0",
+  "system": "CONVERSION LAB - Motor de Evaluación Universitaria",
+  "max_academic_grade": 10.0,
+  "max_didactic_score": 100,
+  "stages": {
+    "stage_1": {
+      "id": "STG-01",
+      "name": "Empresa y Objetivos",
+      "max_points_100": 15,
+      "max_grade_10": 1.5,
+      "components": {
+        "problem_understanding": 3,
+        "research_question": 4,
+        "formal_hypothesis": 4,
+        "analysis_plan": 4
+      },
+      "rubric_criteria": [
+        {
+          "level": "Excelente",
+          "pct": 1.0,
+          "description": "Plantea una hipótesis falseable que relaciona canales y etapas específicas con métricas cuantificables (ej. clics vs sesiones, tiempo de respuesta vs tasa de cierre) y define un plan de 4 pasos metodológicos."
+        },
+        {
+          "level": "Aceptable",
+          "pct": 0.65,
+          "description": "Identifica el problema comercial pero la hipótesis es genérica o carece de variables contrastables."
+        },
+        {
+          "level": "Insuficiente",
+          "pct": 0.0,
+          "description": "Texto vacío, redundante o con respuestas genéricas no vinculadas al caso de Dulces Andinos."
+        }
+      ]
+    },
+    "stage_2": {
+      "id": "STG-02",
+      "name": "Seguimiento, Atribución y Calidad de Datos",
+      "max_points_100": 15,
+      "max_grade_10": 1.5,
+      "components": {
+        "utm_laboratory_execution": 5,
+        "attribution_reconciliation": 5,
+        "cleansing_log_rigor": 5
+      },
+      "rubric_criteria": [
+        {
+          "level": "Excelente",
+          "pct": 1.0,
+          "description": "Ejecuta enlaces en el laboratorio UTM comprobando trazabilidad hasta WhatsApp; identifica en la bitácora anomalías reales (nomenclaturas dispares, duplicados, sin código, fuera de ventana) justificando su tratamiento analítico sin alterar datos brutos."
+        },
+        {
+          "level": "Aceptable",
+          "pct": 0.60,
+          "description": "Construye etiquetas UTM correctas pero la bitácora de depuración omite identificadores de registro o justificaciones técnicas de la discrepancia clics-sesiones."
+        },
+        {
+          "level": "Insuficiente",
+          "pct": 0.0,
+          "description": "No documenta la bitácora o confunde problemas técnicos de medición con deserción de usuarios."
+        }
+      ]
+    },
+    "stage_3": {
+      "id": "STG-03",
+      "name": "Construcción Multi-Embudo",
+      "max_points_100": 15,
+      "max_grade_10": 1.5,
+      "components": {
+        "general_funnel": 5,
+        "channel_funnels": 6,
+        "transitions_and_losses": 4
+      },
+      "rubric_criteria": [
+        {
+          "level": "Excelente",
+          "pct": 1.0,
+          "description": "Construye los 5 embudos (General, FB, IG, TK, GO) con cantidades coherentes, separa adquisición de conversión y calcula pérdidas absolutas con denominadores comparables."
+        },
+        {
+          "level": "Aceptable",
+          "pct": 0.65,
+          "description": "Construye el embudo general pero presenta inconsistencias en los embudos de canales específicos o mezcla unidades de medida."
+        },
+        {
+          "level": "Insuficiente",
+          "pct": 0.0,
+          "description": "Cantidades erróneas o embudo desarticulado sin trazabilidad."
+        }
+      ]
+    },
+    "stage_4": {
+      "id": "STG-04",
+      "name": "Laboratorio de Métricas y Matriz Comparativa",
+      "max_points_100": 20,
+      "max_grade_10": 2.0,
+      "components": {
+        "formula_construction": 6,
+        "mathematical_accuracy": 7,
+        "metrics_matrix_interpretation": 7
+      },
+      "rubric_criteria": [
+        {
+          "level": "Excelente",
+          "pct": 1.0,
+          "description": "Calcula certeramente al menos 12 indicadores pertinentes con variables, escala y unidades correctas; completa la matriz comparativa y redacta contrastes sustentados (ej. alto tráfico vs bajo ROAS de TikTok frente a alta eficiencia de Google Ads)."
+        },
+        {
+          "level": "Aceptable",
+          "pct": 0.60,
+          "description": "Realiza entre 7 y 11 cálculos correctos o la interpretación carece de comparación numérica entre plataformas."
+        },
+        {
+          "level": "Insuficiente",
+          "pct": 0.0,
+          "description": "Menos de 6 cálculos válidos o errores conceptuales graves en numeradores y denominadores."
+        }
+      ]
+    },
+    "stage_5": {
+      "id": "STG-05",
+      "name": "Diagnóstico de Fugas y Decisiones Estratégicas",
+      "max_points_100": 20,
+      "max_grade_10": 2.0,
+      "components": {
+        "bottleneck_diagnosis": 6,
+        "landing_and_whatsapp_audit": 6,
+        "budget_allocation_and_justification": 8
+      },
+      "rubric_criteria": [
+        {
+          "level": "Excelente",
+          "pct": 1.0,
+          "description": "Diagnostica con exactitud la pérdida móvil en Landing A y la caída crítica de ventas en WhatsApp tras 15 minutos de espera; distribuye los $300 vinculando cada acción a una etapa y aportando al menos dos evidencias numéricas por decisión."
+        },
+        {
+          "level": "Aceptable",
+          "pct": 0.65,
+          "description": "Asigna el presupuesto sin exceder los $300 pero la justificación carece de cifras específicas o no vincula la acción con la causa identificada."
+        },
+        {
+          "level": "Insuficiente",
+          "pct": 0.0,
+          "description": "Selección de acciones sin sustento, violación del límite presupuestario o ausencia de diagnóstico."
+        }
+      ]
+    },
+    "stage_6": {
+      "id": "STG-06",
+      "name": "Simulación de Optimización e Informe",
+      "max_points_100": 15,
+      "max_grade_10": 1.5,
+      "components": {
+        "scenarios_modeling": 5,
+        "financial_incremental_contribution": 5,
+        "executive_recommendation_and_report": 5
+      },
+      "rubric_criteria": [
+        {
+          "level": "Excelente",
+          "pct": 1.0,
+          "description": "Modela 3 escenarios con supuestos matemáticos fundamentados en las acciones elegidas; calcula el margen incremental neto deduciendo costos de intervención, explicita riesgos y emite una recomendación gerencial sólida."
+        },
+        {
+          "level": "Aceptable",
+          "pct": 0.60,
+          "description": "Modela escenarios pero no justifica los supuestos cuantitativos o presenta proyecciones como certezas absolutas."
+        },
+        {
+          "level": "Insuficiente",
+          "pct": 0.0,
+          "description": "Aumento arbitrario de tasas sin vinculación estratégica o informe incompleto."
+        }
+      ]
+    }
+  },
+  "argumentative_criteria_weights": {
+    "conceptual_relevance": 0.20,
+    "indicator_selection": 0.15,
+    "numeric_evidence": 0.30,
+    "comparative_reasoning": 0.20,
+    "action_coherence": 0.15
+  }
+}
